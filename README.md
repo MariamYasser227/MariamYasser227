@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:58a6ff&height=210&section=header&text=Mariam%20Yasser&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Aspiring%20Software%20Engineer&descAlignY=62&descSize=17" alt="Mariam Yasser Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:58a6ff&height=210&section=header&text=Mariam%20Yasser&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Engineer&descAlignY=62&descSize=17" alt="Mariam Yasser Header" />
 </div>
 
 <!-- Dynamic Typing Terminal -->
