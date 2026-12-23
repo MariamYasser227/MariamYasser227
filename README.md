@@ -100,13 +100,11 @@ public class MariamYasser {
 
 <img src="https://skillicons.dev/icons?i=java,cpp,c,python,cs,js,html,css&perline=8" alt="Programming Languages" />
 
-<br/><br/>
 
 **Frameworks, Databases, DevOps & IDEs**
 
 <img src="https://skillicons.dev/icons?i=spring,dotnet,postgres,sqlite,docker,githubactions,maven,git,idea,vscode,visualstudio,powershell&perline=6" alt="Frameworks Databases and Tools" />
 
-<br/><br/>
 
 **Messaging, Relational DBs, Load Testing & Docs**
 
@@ -121,10 +119,6 @@ public class MariamYasser {
 ---
 
 ### 📈 Live Engineering Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MariamYasser227&theme=tokyo-night&hide_border=true&area=true" alt="Mariam's GitHub Activity Graph" />
-</div>
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MariamYasser227&show_icons=true&theme=tokyonight&hide_border=true" alt="Mariam's GitHub Stats" />
